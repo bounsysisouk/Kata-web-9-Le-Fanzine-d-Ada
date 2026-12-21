@@ -259,7 +259,30 @@ a:hover {
 }
 
 /* ─── DÉFI 3 — Les étapes numérotées ─────────────────────── */
-
+.etapes {
+  counter-reset: etape;
+}
+.etapes li {
+  counter-increment: etape;
+}
+.etapes li::before {
+  content: counter(etape);
+  position: absolute;
+  left: 0;
+  top: 2px;
+  width: 30px;
+  height: 30px;
+  background: var(--rouge);
+  color: var(--blanc);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Barlow Condenced", sans-serif;
+  font-weight: 800;
+  font-size: 0.95rem;
+  line-height: 1;
+}
 /* ─── DÉFI 4 — La signature de la citation ───────────────── */
 
 /* ─── DÉFI 5 — L'étiquette des encadrés ──────────────────── */
