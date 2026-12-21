@@ -284,7 +284,17 @@ a:hover {
   line-height: 1;
 }
 /* ─── DÉFI 4 — La signature de la citation ───────────────── */
-
+.citation::after {
+  content: "_" attr(data-auteure);
+  display: block;
+  margin-top: 14px;
+  font-family: "Barlow", sans-serif;
+  font-size: 0.9rem;
+  font-style: normal;
+  font-weight: 500;
+  color: var(--gris);
+  line-height: 1.4;
+}
 /* ─── DÉFI 5 — L'étiquette des encadrés ──────────────────── */
 
 /* ─── DÉFI 6 — Les finitions du formulaire ───────────────── */
