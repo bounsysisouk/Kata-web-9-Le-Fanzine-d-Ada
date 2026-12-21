@@ -327,5 +327,13 @@ a:hover {
   font-weight: 700;
 }
 /* ─── BONUS A — Les liens externes ───────────────────────── */
-
+.lien-externe::after {
+  content: " ↗ ("attr(data-source) ")";
+  font-family: "Barlow", sans-serif;
+  font-size: 0.85em;
+  font-weight: 500;
+  color: var(--gris);
+  border: none;
+  margin-left: 4px;
+}
 /* ─── BONUS B — Le trait sous les titres ─────────────────── */
