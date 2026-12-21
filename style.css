@@ -253,9 +253,9 @@ a:hover {
 
 /* ─── DÉFI 2 — Les puces du sommaire ─────────────────────── */
 .sommaire li::marker {
-  content: "⇢";
+  content: "➤";
   color: var(--violet);
-  font-size: 1.25em;
+  font-size: 1.15em;
 }
 
 /* ─── DÉFI 3 — Les étapes numérotées ─────────────────────── */
