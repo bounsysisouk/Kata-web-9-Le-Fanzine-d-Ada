@@ -337,3 +337,11 @@ a:hover {
   margin-left: 4px;
 }
 /* ─── BONUS B — Le trait sous les titres ─────────────────── */
+.titre-section::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background: var(--rouge);
+  margin-top: 10px;
+}
