@@ -284,11 +284,48 @@ a:hover {
   line-height: 1;
 }
 /* ─── DÉFI 4 — La signature de la citation ───────────────── */
-
+.citation::after {
+  content: "_" attr(data-auteure);
+  display: block;
+  margin-top: 14px;
+  font-family: "Barlow", sans-serif;
+  font-size: 0.9rem;
+  font-style: normal;
+  font-weight: 500;
+  color: var(--gris);
+  line-height: 1.4;
+}
 /* ─── DÉFI 5 — L'étiquette des encadrés ──────────────────── */
-
+.encadre::before {
+  content: attr(data-label);
+  position: absolute;
+  top: -12px;
+  left: 2Opx;
+  background: var(--violet);
+  color: var(--blanc);
+  padding: 4px 12px;
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  line-height: 1.2;
+  border-radius: 2px;
+}
+.encadre.attention::before {
+  background: var(--rouge);
+}
 /* ─── DÉFI 6 — Les finitions du formulaire ───────────────── */
-
+.champ input::placeholder,
+.champ textarea::placeholder {
+  color: #B5ADA8;
+  font-style: italic;
+}
+.requis::after {
+  content: " *";
+  color: var(--rouge);
+  font-weight: 700;
+}
 /* ─── BONUS A — Les liens externes ───────────────────────── */
 
 /* ─── BONUS B — Le trait sous les titres ─────────────────── */
