@@ -296,7 +296,25 @@ a:hover {
   line-height: 1.4;
 }
 /* ─── DÉFI 5 — L'étiquette des encadrés ──────────────────── */
-
+.encadre::before {
+  content: attr(data-label);
+  position: absolute;
+  top: -12px;
+  left: 2Opx;
+  background: var(--violet);
+  color: var(--blanc);
+  padding: 4px 12px;
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  line-height: 1.2;
+  border-radius: 2px;
+}
+.encadre.attention::before {
+  background: var(--rouge);
+}
 /* ─── DÉFI 6 — Les finitions du formulaire ───────────────── */
 
 /* ─── BONUS A — Les liens externes ───────────────────────── */
